@@ -1,0 +1,8 @@
+{
+  "$schema":"https://openapi.vercel.sh/vercel.json",
+  "framework":null,
+  "buildCommand":"node -e \"require('fs').mkdirSync('dist',{recursive:true})\"",
+  "outputDirectory":"dist",
+  "functions":{"api/review.mjs":{"includeFiles":"site/**"}},
+  "rewrites":[{"source":"/","destination":"/api/review?__review_path=/"},{"source":"/:path*","destination":"/api/review?__review_path=/:path*"}]
+}

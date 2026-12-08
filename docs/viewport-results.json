@@ -1,0 +1,114 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "bottom_px": {
+      "#first": 390,
+      "#last": 390,
+      "#zip": 471,
+      "#phone": 471,
+      "#email": 552,
+      "input[name=recipient]": 614,
+      ".consent": 673,
+      ".fine": 738,
+      ".primary": 801
+    },
+    "horizontal_overflow": false
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "bottom_px": {
+      "#first": 365,
+      "#last": 365,
+      "#zip": 446,
+      "#phone": 446,
+      "#email": 527,
+      "input[name=recipient]": 589,
+      ".consent": 648,
+      ".fine": 713,
+      ".primary": 776
+    },
+    "horizontal_overflow": false
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "bottom_px": {
+      "#first": 289,
+      "#last": 289,
+      "#zip": 365,
+      "#phone": 365,
+      "#email": 441,
+      "input[name=recipient]": 497,
+      ".consent": 557,
+      ".fine": 619,
+      ".primary": 676
+    },
+    "horizontal_overflow": false
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "bottom_px": {
+      "#first": 319,
+      "#last": 319,
+      "#zip": 395,
+      "#phone": 395,
+      "#email": 471,
+      "input[name=recipient]": 527,
+      ".consent": 587,
+      ".fine": 649,
+      ".primary": 706
+    },
+    "horizontal_overflow": false
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "bottom_px": {
+      "#first": 729,
+      "#last": 729,
+      "#zip": 810,
+      "#phone": 810,
+      "#email": 891,
+      "input[name=recipient]": 953,
+      ".consent": 992,
+      ".fine": 1038,
+      ".primary": 1101
+    },
+    "horizontal_overflow": false
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "bottom_px": {
+      "#first": 789,
+      "#last": 789,
+      "#zip": 869,
+      "#phone": 869,
+      "#email": 950,
+      "input[name=recipient]": 1012,
+      ".consent": 1119,
+      ".fine": 1235,
+      ".primary": 1300
+    },
+    "horizontal_overflow": false
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "bottom_px": {
+      "#first": 836,
+      "#last": 836,
+      "#zip": 917,
+      "#phone": 917,
+      "#email": 997,
+      "input[name=recipient]": 1059,
+      ".consent": 1188,
+      ".fine": 1304,
+      ".primary": 1369
+    },
+    "horizontal_overflow": false
+  }
+]
