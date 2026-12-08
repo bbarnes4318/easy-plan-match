@@ -9,10 +9,10 @@ print(p.stdout.readline().decode().strip(),flush=True)
 report=[]
 pub=root/'site'
 def render(page, route='/'):
- html=urllib.request.urlopen(base+route).read().decode().replace('<link rel="stylesheet" href="/style.css">','<style>'+ (pub/'style.css').read_text()+'</style>').replace('<script src="/app.js" defer></script>','').replace('/wordmark-clean.webp','data:image/webp;base64,'+base64.b64encode((pub/'wordmark-clean.webp').read_bytes()).decode()).replace('/hero-couple.webp','data:image/webp;base64,'+base64.b64encode((pub/'hero-couple.webp').read_bytes()).decode())
+ html=urllib.request.urlopen(base+route).read().decode().replace('<link rel="stylesheet" href="/style.css">','<style>'+ (pub/'style.css').read_text().replace('url(/inter-latin.woff2)','url(data:font/woff2;base64,'+base64.b64encode((pub/'inter-latin.woff2').read_bytes()).decode()+')')+'</style>').replace('<script src="/app.js" defer></script>','').replace('/wordmark-clean.webp','data:image/webp;base64,'+base64.b64encode((pub/'wordmark-clean.webp').read_bytes()).decode()).replace('/hero-couple.webp','data:image/webp;base64,'+base64.b64encode((pub/'hero-couple.webp').read_bytes()).decode())
  html=html.replace('</body>','<script>(()=>{'+ (pub/'app.js').read_text().replace('crypto.randomUUID()','"00000000-0000-4000-8000-000000000000"')+'})()</script></body>')
  # Render the actual served HTML with its local assets inlined; no navigation outside the local fixture.
- page.set_content(html,wait_until='load')
+ page.set_content(html,wait_until='load');page.evaluate('document.fonts.ready')
 try:
  with sync_playwright() as pw:
   browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),args=['--no-sandbox','--no-proxy-server'])

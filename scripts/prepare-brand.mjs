@@ -1,0 +1,1 @@
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');fs.copyFileSync(path.join(root,'node_modules','@fontsource-variable','inter','files','inter-latin-wght-normal.woff2'),path.join(root,'site','inter-latin.woff2'));console.log('Prepared self-hosted Inter font.');

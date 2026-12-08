@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "node -e \"const fs=require('node:fs');fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/robots.txt','User-agent: *\\nDisallow: /\\n')\"",
+  "buildCommand": "node scripts/prepare-brand.mjs && node -e \"const fs=require('node:fs');fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/robots.txt','User-agent: *\\nDisallow: /\\n')\"",
   "outputDirectory": "dist",
   "functions": {
     "api/review.mjs": {

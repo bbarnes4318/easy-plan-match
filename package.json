@@ -1,1 +1,17 @@
-{"name":"easyplanmatch-review","version":"0.1.0","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node --test tests/api.test.mjs"},"engines":{"node":">=20"}}
+{
+  "name": "easyplanmatch-review",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/api.test.mjs",
+    "postinstall": "node scripts/prepare-brand.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.1"
+  }
+}
